@@ -1,0 +1,1 @@
+Upload index.html and .nojekyll directly to the repo root. Do not upload any images or folders from prior attempts. The real index.html starts with <!DOCTYPE html>.
