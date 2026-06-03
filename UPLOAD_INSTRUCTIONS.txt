@@ -1,0 +1,22 @@
+# Twin Med - Bethlehem, PA - Market Intelligence Dashboard
+
+GitHub Pages upload package.
+
+## Upload instructions
+
+1. Unzip this package on your computer.
+2. Upload the **contents** of this folder to the root of your GitHub repository, not the ZIP itself.
+3. Confirm these items sit directly in the repo root:
+   - `index.html`
+   - `.nojekyll`
+   - `README.md`
+   - `.gitignore`
+   - `assets/` folder
+4. Commit the upload.
+5. Go to **Settings > Pages**.
+6. Set Source to **Deploy from a branch**, Branch to **main**, Folder to **/root**.
+7. Save and wait a few minutes for GitHub Pages to publish.
+
+## Why this package is split into assets
+
+The original dashboard was a single self-contained HTML file with all images embedded, which exceeded GitHub browser upload limits. This package preserves the same dashboard presentation but stores images in the `assets/` folder so each uploaded file remains much smaller.
